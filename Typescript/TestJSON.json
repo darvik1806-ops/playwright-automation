@@ -1,0 +1,21 @@
+{
+
+
+"Username" : "Admin",
+"Password"  : "123",
+"broser" : "chrome",
+"browsers" : [
+"Chrome",
+"edge"
+],
+
+"user": {
+"Username" : "Admin1",
+"Password"  : "1234"
+
+}
+
+
+}
+
+
