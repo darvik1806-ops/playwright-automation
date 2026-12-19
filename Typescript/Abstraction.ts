@@ -27,7 +27,7 @@ let LoginPage= new Login();
 LoginPage.abc();
 
 
-console.log("Login Page is working ");
+console.log("Login Page is working fine");
 
 
 
